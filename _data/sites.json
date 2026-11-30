@@ -22818,7 +22818,7 @@
         "name": "UpSkill Community",
         "url": "https://www.upskillcommunity.net/settings#your-data",
         "difficulty": "easy",
-        "notes": "Go to Settings > Your Data (GDPR), click 'Delete my account', and tick the confirmation box to proceed. Deletion is permanent and cannot be undone. Payment records required for tax and accounting may be retained in anonymized form. You can download a copy of your data first from the same page.",
+        "notes": "Go to Settings ⮕ Your Data (GDPR), click 'Delete my account', and tick the confirmation box to proceed. Deletion is permanent and cannot be undone. Payment records required for tax and accounting may be retained in anonymized form. You can download a copy of your data first from the same page.",
         "domains": ["upskillcommunity.net"]
     },
     {
