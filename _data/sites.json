@@ -6541,6 +6541,13 @@
         "domains": ["enjoei.com.br"]
     },
     {
+        "name": "Enpass",
+        "url": "https://help.enpass.io/personal/latest/all/deleting-an-enpass-account-duplicate",
+        "difficulty": "easy",
+        "notes": "On iOS or Android, open Settings, tap your registered email address and select Delete Account. The Mac App Store version also offers account deletion. Contact support for other versions. Cancel your subscription and remove any local or cloud vaults separately.",
+        "domains": ["enpass.io"]
+    },
+    {
         "name": "Enphase",
         "url": "https://support.enphase.com/s/article/deleting-your-enphase-app-account",
         "difficulty": "easy",
