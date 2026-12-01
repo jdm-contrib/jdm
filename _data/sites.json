@@ -6557,6 +6557,16 @@
         "domains": ["right.com.cn"]
     },
     {
+        "name": "Ente",
+        "url": "https://ente.com/help/auth/faq/#how-can-i-delete-my-account",
+        "difficulty": "easy",
+        "notes": "Select Delete account in the app settings. Deletion covers Ente Photos, Auth and Locker. Before deleting, verify that you can still sign in to services that use your Auth codes with another authenticator or recovery method.",
+        "domains": [
+            "ente.com",
+            "ente.io"
+        ]
+    },
+    {
         "name": "Envato",
         "url": "https://help.market.envato.com/hc/en-us/articles/202500394-How-Do-I-Close-My-Account-",
         "difficulty": "hard",
