@@ -17683,6 +17683,13 @@
         ]
     },
     {
+        "name": "Psono",
+        "url": "https://doc.psono.com/user/other/delete-account.html",
+        "difficulty": "easy",
+        "notes": "Open Account, select the Delete Account tab, then confirm with your password. Data already shared with other people remains available to them.",
+        "domains": ["psono.com"]
+    },
+    {
         "name": "PTC (MathCad, Vuforia Chalk Community)",
         "url": "https://www.ptc.com/en/support/article/CS115856",
         "difficulty": "hard",
