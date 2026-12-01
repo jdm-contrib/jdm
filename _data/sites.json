@@ -21193,10 +21193,10 @@
     },
     {
         "name": "Tailscale",
-        "url": "https://tailscale.com/kb/1237/delete-tailnet",
-        "difficulty": "limited",
-        "notes": "Tailscale uses Single Sign-on with identity providers. As such, deleting the account can only be done through the identity provider itself. (apparently, accounts made with Passkeys cannot be deleted)",
-        "notes_fr": "Tailscale utilise le Single Sign-on avec des fournisseurs d'identité. Supprimer le compte ne peut donc être fait uniquement auprès du fournisseur d'identité. (apparemment, les comptes faits avec une Passkey ne peuvent pas être supprimés)",
+        "url": "https://tailscale.com/contact/support?type=accountdeletion",
+        "difficulty": "hard",
+        "notes": "Use the support form to request deletion of your Tailscale account. If you only want to leave a shared network, ask its administrator to remove you. Owners can delete an entire network from the admin console.",
+        "notes_fr": "Utilisez le formulaire d’assistance pour demander la suppression de votre compte Tailscale. Si vous souhaitez seulement quitter un réseau partagé, demandez à son administrateur de vous en retirer. Le propriétaire peut supprimer le réseau entier depuis la console d’administration.",
         "domains": ["tailscale.com"]
     },
     {
