@@ -1770,9 +1770,9 @@
     },
     {
         "name": "Auth0",
-        "url": "https://community.auth0.com/t/how-can-i-delete-my-auth0-auth0-community-forum-account/34689",
+        "url": "https://support.auth0.com/center/s/article/how-to-delete-an-auth0-community-forum-account",
         "difficulty": "hard",
-        "notes": "Delete all tenants on the Auth0 dashboard then send a private message to a support moment on the forums.",
+        "notes": "Send a private message to @support on the Auth0 Community forum. Ask to delete your Auth0 account and include the email address used to register and your reason. Deleting your forum profile is a separate request.",
         "domains": ["auth0.com"]
     },
     {
