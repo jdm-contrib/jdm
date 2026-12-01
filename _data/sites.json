@@ -15290,11 +15290,10 @@
     },
     {
         "name": "NordPass",
-        "url": "https://nordpass.com/privacy-policy/#choices-related-to-your-data",
+        "url": "https://support.nordpass.com/hc/en-us/articles/360006668297-How-to-delete-my-NordPass-account",
         "difficulty": "hard",
-        "notes": "\"If you’d like to delete your account or data, please contact us at support@nordpass.com\"",
-        "notes_tr": "Hesabınızı veya verilerinizi silmek isterseniz, lütfen bizimle iletişime geçin.",
-        "email": "support@nordpass.com",
+        "notes": "To delete only NordPass, open Settings from your profile in the mobile app, choose Delete account and submit the request. Support will email you to finish. Deleting your entire Nord Account also affects other Nord services.",
+        "notes_tr": "Yalnızca NordPass hesabınızı silmek için mobil uygulamada profilinizden Ayarlar’a gidin, Hesabı sil seçeneğine dokunun ve isteğinizi gönderin. İşlemi tamamlamak için destek ekibinden bir e-posta alacaksınız. Nord Hesabınızın tamamını silerseniz diğer Nord hizmetleri de etkilenir.",
         "domains": ["nordpass.com"]
     },
     {
