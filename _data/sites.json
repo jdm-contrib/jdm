@@ -19900,6 +19900,13 @@
         ]
     },
     {
+        "name": "Snyk",
+        "url": "https://app.snyk.io/account",
+        "difficulty": "easy",
+        "notes": "Sign in with the login method for the account you want to delete, then delete it from your account settings. Assign another administrator to a shared organization first. Snyk deletes organizations where you were the last remaining user.",
+        "domains": ["snyk.io"]
+    },
+    {
         "name": "Social Blade",
         "url": "https://socialblade.com/account",
         "difficulty": "easy",
