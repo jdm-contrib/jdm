@@ -4072,6 +4072,13 @@
         "domains": ["clippings.io"]
     },
     {
+        "name": "Cloaked",
+        "url": "https://help.cloaked.com/en/articles/13274441-delete-your-cloaked-account",
+        "difficulty": "medium",
+        "notes": "Update any logins that send recovery codes to a Cloaked address or phone number. Cancel your subscription separately. On desktop, open Settings, then Account and Manage Account to schedule deletion. You can wait 30 days or return to Account settings and confirm immediate deletion with your password.",
+        "domains": ["cloaked.com"]
+    },
+    {
         "name": "Clockify",
         "url": "https://app.clockify.me/user/settings/delete",
         "difficulty": "easy",
