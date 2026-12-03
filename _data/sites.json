@@ -11366,7 +11366,8 @@
         "name": "Kijiji",
         "url": "https://help.kijiji.ca/helpdesk/contact-us-step/other",
         "difficulty": "hard",
-        "notes": "Must contact customer service using the online form. Once completed, wait for e-mail from them. You will need you to reply to this e-mail confirming that the account you e-mailed from should be closed.",
+        "email": "gp.kijijij-community-connect@adevinta.com",
+        "notes": "Send them a request by contacting the Support-Inbox e-mail and stating Privacy - Delete Information. You may also initiate a request via the Kijiji app by selecting ‘account settings’ ⮕ ‘manage account’ ⮕ ‘request account deletion’",
         "domains": [
             "kijiji.ca",
             "help.kijiji.ca"
