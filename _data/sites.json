@@ -9676,6 +9676,13 @@
         ]
     },
     {
+        "name": "Higgsfield",
+        "url": "https://higgsfield.ai/me/settings",
+        "difficulty": "medium",
+        "notes": "On the settings page, scroll to the bottom, expand the account deletion panel, select all the checkboxes and click the Delete button. You will then be asked to type \"Delete\" to confirm the request. Once confirmed, your account will enter the deletion process. You have 30 days to reactivate your account before it is permanently deleted.",
+        "domains": ["higgsfield.ai"]
+    },
+    {
         "name": "HigherMe",
         "url": "https://app.higherme.com/profile/settings",
         "difficulty": "easy",
