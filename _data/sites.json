@@ -149,6 +149,13 @@
         ]
     },
     {
+        "name": "4pvs.su",
+        "url": "https://4vps.su/tickets/newticket",
+        "difficulty": "hard",
+        "notes": "Need to send a ticket with topic \"Account deletion request\"",
+        "domains": ["4vps.su"]
+    },
+    {
         "name": "4shared",
         "url": "https://www.4shared.com/web/account/settings#overview",
         "difficulty": "easy",
@@ -5815,6 +5822,12 @@
         "email": "feedback@downapp.com"
     },
     {
+        "name": "dpdgroup",
+        "url": "https://www.dpdgroup.com/nl/mydpd/profile",
+        "difficulty": "easy",
+        "domains": ["dpdgroup.com"]
+    },
+    {
         "name": "Dr. Martens",
         "url": "https://drmartens-privacy.my.onetrust.com/webform/96329145-6b18-4c1e-ba38-1fd083dd4e59/77c77c42-7fd2-4c45-9cee-242767264101",
         "difficulty": "hard",
@@ -9281,6 +9294,16 @@
         "notes_tr": "Sayfanın altına doğru kaydırın ve kırmızı \"Hesabı Sil\" tuşuna tıklayın"
     },
     {
+        "name": "H2.NEXUS",
+        "url": "https://my.h2.nexus/billmgr?startform=gdpr_remove_personaldata",
+        "difficulty": "hard",
+        "notes": "There's an option to delete account from user settings, but it redirects you to send a ticket with \"Elimination of personal data\" ticket. Be careful and choose \"Customer Service Department\" in Department option before sending ticket, because AI Assistant can't do that.",
+        "domains": [
+            "my.h2.nexus",
+            "h2.nexus"
+        ]
+    },
+    {
         "name": "Habbo",
         "url": "https://help.habbo.com/hc/en-us/requests/new",
         "difficulty": "hard",
@@ -9651,6 +9674,13 @@
             "community.hide.me",
             "member.hide.me"
         ]
+    },
+    {
+        "name": "Higgsfield",
+        "url": "https://higgsfield.ai/me/settings",
+        "difficulty": "medium",
+        "notes": "On the settings page, scroll to the bottom, expand the account deletion panel, select all the checkboxes and click the Delete button. You will then be asked to type \"Delete\" to confirm the request. Once confirmed, your account will enter the deletion process. You have 30 days to reactivate your account before it is permanently deleted.",
+        "domains": ["higgsfield.ai"]
     },
     {
         "name": "HigherMe",
@@ -13306,6 +13336,13 @@
         "domains": ["mediawiki.org"]
     },
     {
+        "name": "Medibang",
+        "url": "https://medibang.com/auth/leave/",
+        "difficulty": "easy",
+        "notes": "Press \"Withdraw\" button to send deletion request to Medibang",
+        "domains": ["medibang.com"]
+    },
+    {
         "name": "Medium",
         "url": "https://medium.com/me/settings",
         "difficulty": "easy",
@@ -13962,7 +13999,6 @@
         "notes_tr": "Hesabınızı kaldırmak için bir mesaj göndermelisiniz.",
         "domains": ["mobify.com"]
     },
-
     {
         "name": "Mobileread Forums",
         "url": "https://www.mobileread.com/forums/sendmessage.php",
