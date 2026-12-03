@@ -18234,6 +18234,12 @@
         "domains": ["recreation.gov"]
     },
     {
+        "name": "Recurbate",
+        "url": "https://rec-ur-bate.com/account/delete",
+        "difficulty": "easy",
+        "domains": ["rec-ur-bate.com"]
+    },
+    {
         "name": "Red Hat",
         "url": "https://www.redhat.com/en/about/personal-data-request",
         "difficulty": "hard",
