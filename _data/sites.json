@@ -13329,6 +13329,13 @@
         "domains": ["mediawiki.org"]
     },
     {
+        "name": "Medibang",
+        "url": "https://medibang.com/auth/leave/",
+        "difficulty": "easy",
+        "notes": "Press \"Withdraw\" button to send deletion request to Medibang",
+        "domains": ["medibang.com"]
+    },
+    {
         "name": "Medium",
         "url": "https://medium.com/me/settings",
         "difficulty": "easy",
