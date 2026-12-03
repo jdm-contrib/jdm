@@ -9294,6 +9294,16 @@
         "notes_tr": "Sayfanın altına doğru kaydırın ve kırmızı \"Hesabı Sil\" tuşuna tıklayın"
     },
     {
+        "name": "H2.NEXUS",
+        "url": "https://my.h2.nexus/billmgr?startform=gdpr_remove_personaldata",
+        "difficulty": "hard",
+        "notes": "There's an option to delete account from user settings, but it redirects you to send a ticket with \"Elimination of personal data\" ticket. Be careful and choose \"Customer Service Department\" in Department option before sending ticket, because AI Assistant can't do that.",
+        "domains": [
+            "my.h2.nexus",
+            "h2.nexus"
+        ]
+    },
+    {
         "name": "Habbo",
         "url": "https://help.habbo.com/hc/en-us/requests/new",
         "difficulty": "hard",
