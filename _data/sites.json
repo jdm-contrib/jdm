@@ -149,6 +149,13 @@
         ]
     },
     {
+        "name": "4pvs.su",
+        "url": "https://4vps.su/tickets/newticket",
+        "difficulty": "hard",
+        "notes": "Need to send a ticket with topic \"Account deletion request\"",
+        "domains": ["4vps.su"]
+    },
+    {
         "name": "4shared",
         "url": "https://www.4shared.com/web/account/settings#overview",
         "difficulty": "easy",
