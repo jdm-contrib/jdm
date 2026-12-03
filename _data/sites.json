@@ -5815,6 +5815,12 @@
         "email": "feedback@downapp.com"
     },
     {
+        "name": "dpdgroup",
+        "url": "https://www.dpdgroup.com/nl/mydpd/profile",
+        "difficulty": "easy",
+        "domains": ["dpdgroup.com"]
+    },
+    {
         "name": "Dr. Martens",
         "url": "https://drmartens-privacy.my.onetrust.com/webform/96329145-6b18-4c1e-ba38-1fd083dd4e59/77c77c42-7fd2-4c45-9cee-242767264101",
         "difficulty": "hard",
