@@ -15226,6 +15226,12 @@
         "domains": ["niche.com"]
     },
     {
+        "name": "Nicovideo",
+        "url": "https://account.nicovideo.jp/unregister",
+        "difficulty": "easy",
+        "domains": ["nicovideo.jp"]
+    },
+    {
         "name": "Nike",
         "url": "https://www.nike.com/pt/member/settings",
         "difficulty": "easy",
