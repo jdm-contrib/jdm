@@ -23412,10 +23412,10 @@
     },
     {
         "name": "VK/ВКонтакте",
-        "url": "https://vk.com/settings?act=deactivate",
+        "url": "https://vk.ru/settings?act=deactivate",
         "difficulty": "impossible",
-        "notes": "Though easy to deactivate, some of your data is never deleted",
-        "domains": ["vk.com"]
+        "notes": "Though easy to deactivate, some of your data is never deleted to comply with Russian law.",
+        "domains": ["vk.ru"]
     },
     {
         "name": "Voi",
