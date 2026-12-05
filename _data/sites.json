@@ -7085,6 +7085,13 @@
         "domains": ["fanfiction.net"]
     },
     {
+        "name": "Fantia",
+        "url": "https://fantia.jp/mypage/leave",
+        "difficulty": "easy",
+        "notes": "If you have a fan club, you need to cancel it before deleting your account.",
+        "domains": ["fantia.jp"]
+    },
+    {
         "name": "Fastcompany",
         "url": "https://fastcompany.com",
         "difficulty": "impossible",
