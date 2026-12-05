@@ -7085,6 +7085,13 @@
         "domains": ["fanfiction.net"]
     },
     {
+        "name": "Fantia",
+        "url": "https://fantia.jp/mypage/leave",
+        "difficulty": "easy",
+        "notes": "If you have a fan club, you need to cancel it before deleting your account.",
+        "domains": ["fantia.jp"]
+    },
+    {
         "name": "Fastcompany",
         "url": "https://fastcompany.com",
         "difficulty": "impossible",
@@ -15217,6 +15224,12 @@
         "difficulty": "hard",
         "notes": "Deactivating your account in account settings does not fully remove your data. To delete your data, you need to file a deletion request at the linked page.",
         "domains": ["niche.com"]
+    },
+    {
+        "name": "Nicovideo",
+        "url": "https://account.nicovideo.jp/unregister",
+        "difficulty": "easy",
+        "domains": ["nicovideo.jp"]
     },
     {
         "name": "Nike",
@@ -23412,10 +23425,10 @@
     },
     {
         "name": "VK/ВКонтакте",
-        "url": "https://vk.com/settings?act=deactivate",
+        "url": "https://vk.ru/settings?act=deactivate",
         "difficulty": "impossible",
-        "notes": "Though easy to deactivate, some of your data is never deleted",
-        "domains": ["vk.com"]
+        "notes": "Though easy to deactivate, some of your data is never deleted to comply with Russian law.",
+        "domains": ["vk.ru"]
     },
     {
         "name": "Voi",
