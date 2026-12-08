@@ -20016,7 +20016,7 @@
         "difficulty": "easy",
         "notes": "Sign in with a verified email address, open Profile settings, and scroll to Delete account. Enter your current password and confirm Delete account. If your email address is unverified, verify it first for the deletion button to appear. Order and payment records remain after account deletion.",
         "domains": ["sociofame.com"]
-    }
+    },
     {
         "name": "Sofascore",
         "url": "https://sofascore.helpscoutdocs.com/article/55-how-to-delete-account?lng=en",
