@@ -15314,6 +15314,13 @@
         "domains": ["njal.la"]
     },
     {
+        "name": "NoctHost",
+        "url": "https://nocthost.com/docs/account-security",
+        "difficulty": "easy",
+        "notes": "Delete all servers, load balancers, volumes and backups first. Then open Profile in the dashboard, scroll to Delete account, enter your password (and two-factor code if enabled), type your email and confirm. Any remaining balance is not refunded. Payment records and invoices are kept without your email, as accounting law requires.",
+        "domains": ["nocthost.com"]
+    },
+    {
         "name": "NodeChef",
         "url": "https://www.nodechef.com/",
         "difficulty": "easy",
