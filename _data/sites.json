@@ -15219,6 +15219,13 @@
         "domains": ["nicequest.com"]
     },
     {
+        "name": "NiceScribe",
+        "url": "https://nicescribe.com/privacy#deletion",
+        "difficulty": "easy",
+        "notes": "Sign in, open Account in the app, click \"Delete account\" at the bottom of the page, and enter your email address to confirm. All transcripts, recordings and exports are removed immediately (media within 24 hours, encrypted backups within about 89 days) and any active subscription is cancelled right away.",
+        "domains": ["nicescribe.com"]
+    },
+    {
         "name": "Niche",
         "url": "https://preferences.niche.com",
         "difficulty": "hard",
