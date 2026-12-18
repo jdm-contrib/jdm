@@ -19626,6 +19626,17 @@
         ]
     },
     {
+        "name": "Simkl",
+        "url": "https://simkl.com/settings/login/clean-or-delete/",
+        "difficulty":"medium",
+        "notes": "Settings in the Browser ⮕ Main Settings (if not already selected) ⮕ Login & Password ⮕ CLEAN OR DELETE MY ACCOUNT ⮕ Delete Simkl account ⮕ Link in the Mail from Sinkl ⮕ Delete Account",
+        "domains": [
+            "simkl.com",
+            "passport.simkl.com"
+        ]
+
+    },
+    {
         "name": "Simple",
         "url": "https://help.simple.life/en/articles/9887975-how-to-delete-your-account-or-request-data-deletion",
         "difficulty": "easy",
