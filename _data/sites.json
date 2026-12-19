@@ -590,7 +590,10 @@
         "name": "Akahu",
         "url": "https://www.akahu.nz/privacy-notice",
         "difficulty": "easy",
-        "domains": ["akahu.nz", "my.akahu.nz"]
+        "domains": [
+            "akahu.nz",
+            "my.akahu.nz"
+        ]
     },
     {
         "name": "AI Bank Statement converter",
