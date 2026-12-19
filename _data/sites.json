@@ -587,15 +587,6 @@
         "domains": ["agoda.com"]
     },
     {
-        "name": "Akahu",
-        "url": "https://www.akahu.nz/privacy-notice",
-        "difficulty": "easy",
-        "domains": [
-            "akahu.nz",
-            "my.akahu.nz"
-        ]
-    },
-    {
         "name": "AI Bank Statement converter",
         "url": "https://aibankstatement.com/contact-us",
         "difficulty": "hard",
@@ -792,6 +783,15 @@
         "domains": [
             "console.aiven.io",
             "aiven.io"
+        ]
+    },
+    {
+        "name": "Akahu",
+        "url": "https://www.akahu.nz/privacy-notice",
+        "difficulty": "easy",
+        "domains": [
+            "akahu.nz",
+            "my.akahu.nz"
         ]
     },
     {
