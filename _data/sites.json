@@ -16774,6 +16774,17 @@
         "domains": ["peopleperhour.com"]
     },
     {
+        "name": "PepeHost",
+        "url": "https://pepehost.eu/docs/Privacy-Policy.pdf",
+        "difficulty": "hard",
+        "email": "kontakt@pepehost.pl",
+        "email_body": "Please delete my PepeHost account. I sign in with XXXXXX.",
+        "domains": [
+            "pepehost.eu",
+            "pepehost.pl"
+        ]
+    },
+    {
         "name": "Perfect Panel",
         "url": "https://perfectpanel.com",
         "difficulty": "impossible",
