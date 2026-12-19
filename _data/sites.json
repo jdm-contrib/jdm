@@ -1497,7 +1497,8 @@
         "name": "ARD",
         "url": "https://accounts.ard.de/konto/loeschen",
         "difficulty": "easy",
-        "notes_de": "In den Accounteinstellungen ist der Menüpunkt Datenschutz und dort der Punkt Account löschen. Dort einfach Passwort eingeben und auf \"Konto unwiderruflich löschen\" klicken.",
+        "notes": "In the account settings, go to the 'Privacy' menu and then select 'Delete Account'. Simply enter your password and click 'Permanently delete account'.",
+        "notes_de": "In die Accounteinstellungen gehen, dort in den Menüpunkt 'Datenschutz' und dort auf 'Account löschen'. Dann einfach Passwort eingeben und auf 'Konto unwiderruflich löschen' klicken.",
         "domains": [
             "accounts.ard.de",
             "ard.de",
