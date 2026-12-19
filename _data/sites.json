@@ -786,6 +786,15 @@
         ]
     },
     {
+        "name": "Akahu",
+        "url": "https://www.akahu.nz/privacy-notice",
+        "difficulty": "easy",
+        "domains": [
+            "akahu.nz",
+            "my.akahu.nz"
+        ]
+    },
+    {
         "name": "AKAI Professional",
         "url": "https://www.akaipro.com/privacy-policy",
         "email": "privacy@inmusicbrands.com",
