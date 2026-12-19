@@ -9089,6 +9089,7 @@
         "name": "Greensurance",
         "url": "https://greensurance.digitalerversicherungsmanager.de/mein-konto/loeschen",
         "difficulty": "easy",
+        "notes": "Go to the account settings and then click Delete account at the bottom of the tab, then on Yes, delete now",
         "notes_de": "In die Kontoeinstellungen gehen und dann unter dem Reiter Persönliche Daten unten auf Konto löschen klicken, danach auf Ja, jetzt löschen",
         "domains": [
             "greensurance.de",
