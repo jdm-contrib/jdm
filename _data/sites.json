@@ -9822,7 +9822,6 @@
         "url": "https://account.nabucasa.com/settings",
         "difficulty": "easy",
         "notes": "Log in to your account ⮕ 'Account settings' ⮕ 'Delete Account' ⮕ Enter your email ⮕ 'Delete Account'",
-        "notes_de": "",
         "domains":[
             "nabucasa.com",
             "account.nabucasa.com",
