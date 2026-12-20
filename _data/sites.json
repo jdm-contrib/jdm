@@ -9818,6 +9818,21 @@
         ]
     },
     {
+        "name": "Home Assistant Link / Nabu Casa",
+        "url": "https://account.nabucasa.com/settings",
+        "difficulty": "easy",
+        "notes": "Log in to your account ⮕ 'Account settings' ⮕ 'Delete Account' ⮕ Enter your email ⮕ 'Delete Account'",
+        "notes_de": "",
+        "domains":[
+            "nabucasa.com",
+            "account.nabucasa.com",
+            "support.nabucasa.com",
+            "home-assistant.io",
+            "homeassistant.local",
+            "openhomefoundation.org"
+        ]
+    },
+    {
         "name": "The Home Depot",
         "url": "https://www.homedepot.com/myaccount/profile/closeAccount",
         "difficulty": "easy",
