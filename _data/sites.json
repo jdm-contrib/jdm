@@ -593,6 +593,14 @@
         "domains": ["aibankstatement.com"]
     },
     {
+        "name": "AI Checker Humanizer",
+        "url": "https://aicheckerhumanizer.com/privacy",
+        "notes": "Email support from the address on your account. They reply within 30 days. Any subscription is cancelled when the account is deleted.",
+        "difficulty": "hard",
+        "email": "support@aicheckerhumanizer.com",
+        "domains": ["aicheckerhumanizer.com"]
+    },
+    {
         "name": "AI Flux Krea Image Generator",
         "url": "https://aifluxkrea.com/privacy",
         "notes": "Send an email requesting account deletion and wait a few days for processing.",
