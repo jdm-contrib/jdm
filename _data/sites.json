@@ -18468,9 +18468,7 @@
         "url": "https://reeladsai.com/dashboard/settings",
         "difficulty": "easy",
         "notes": "Sign in, open Settings, choose 'Delete account…' and type DELETE to confirm. Uploads and videos are deleted and remaining credits are forfeited; order records are kept for accounting.",
-        "domains": [
-            "reeladsai.com"
-        ]
+        "domains": ["reeladsai.com"]
     },
     {
         "name": "Reg.ru",
