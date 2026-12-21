@@ -18464,6 +18464,13 @@
         ]
     },
     {
+        "name": "ReelAds AI",
+        "url": "https://reeladsai.com/dashboard/settings",
+        "difficulty": "easy",
+        "notes": "Sign in, open Settings, choose 'Delete account…' and type DELETE to confirm. Uploads and videos are deleted and remaining credits are forfeited; order records are kept for accounting.",
+        "domains": ["reeladsai.com"]
+    },
+    {
         "name": "Reg.ru",
         "url": "https://help.reg.ru/support/#request",
         "difficulty": "hard",
