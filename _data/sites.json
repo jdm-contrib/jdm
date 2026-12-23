@@ -13409,6 +13409,17 @@
         "domains": ["medibang.com"]
     },
     {
+        "name": "MEDION",
+        "url": "https://www.medion.com/de/shop/datenschutz",
+        "difficulty": "hard",
+        "notes": "Send an email from the address associated with your account and request the deletion of your account and personal data. You will lose access to your product registrations and support cases. Order data may be retained where required by law.",
+        "notes_de": "Sende eine E-Mail von der mit deinem Konto verknüpften Adresse und bitte um die Löschung deines Kontos und deiner personenbezogenen Daten. Du verlierst dadurch den Zugriff auf deine Produktregistrierungen und Serviceanfragen. Bestelldaten können aufgrund gesetzlicher Pflichten weiter aufbewahrt werden.",
+        "email": "datenschutz@medion.com",
+        "email_subject": "MEDION Account Deletion Request",
+        "email_body": "Please delete my MEDION account and all personal data associated with it. My account is registered to this email address.",
+        "domains": ["medion.com"]
+    },
+    {
         "name": "Medium",
         "url": "https://medium.com/me/settings",
         "difficulty": "easy",
