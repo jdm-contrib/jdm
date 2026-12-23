@@ -9975,6 +9975,14 @@
         ]
     },
     {
+        "name": "HousingAnywhere",
+        "url": "https://housinganywhere.com/my/profile/edit",
+        "difficulty": "easy",
+        "notes": "Sign in and click 'Delete account' on the linked page.",
+        "notes_de": "Melde dich an und klicke auf der verlinkten Seite auf 'Delete account'.",
+        "domains": ["housinganywhere.com"]
+    },
+    {
         "name": "Houzz",
         "url": "https://help.houzz.com/s/article/How-do-I-delete-my-account",
         "difficulty": "hard",
