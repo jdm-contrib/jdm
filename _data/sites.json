@@ -14709,6 +14709,18 @@
         "domains": ["myparcel.nl"]
     },
     {
+        "name": "MyProtein",
+        "url": "https://www.myprotein.com/c/customer-services/privacy-and-security/",
+        "url_de": "https://de.myprotein.com/c/customer-services/privacy-and-security/",
+        "difficulty": "hard",
+        "notes": "Send an email from the address associated with your account and request the deletion of your account and personal data. Purchase records may be retained for invoicing, tax and warranty purposes.",
+        "notes_de": "Sende eine E-Mail von der mit deinem Konto verknüpften Adresse und bitte um die Löschung deines Kontos und deiner personenbezogenen Daten. Kaufbelege können für Rechnungs-, Steuer- und Garantiezwecke aufbewahrt werden.",
+        "email": "customer.experience@thehutgroup.com",
+        "email_subject": "MyProtein Account Deletion Request",
+        "email_body": "Please delete my MyProtein account and all personal data associated with it. My account is registered to this email address.",
+        "domains": ["myprotein.com"]
+    },
+    {
         "name": "MyScript",
         "url": "https://sso.myscript.com/v1/api/account/delete/request",
         "difficulty": "easy",
