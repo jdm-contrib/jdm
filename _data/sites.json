@@ -20554,6 +20554,18 @@
         "domains": ["boutique.sb29.com"]
     },
     {
+        "name": "Staffeins",
+        "url": "https://team.staffeins.de/service/loeschung-persoenlicher-daten/",
+        "difficulty": "medium",
+        "notes": "Fill out the form on the linked page and confirm the request via the email you receive. Your data will only be fully deleted once all payroll processes are completed. If you are still employed there, the request is also treated as your resignation.",
+        "notes_de": "Fülle das Formular auf der verlinkten Seite aus und bestätige die Anfrage über die E-Mail, die du erhältst. Deine Daten werden erst vollständig gelöscht, wenn alle Abrechnungsvorgänge abgeschlossen sind. Falls du dort noch beschäftigt bist, gilt die Anfrage gleichzeitig als Kündigung.",
+        "domains": [
+            "staffeins.de",
+            "staffeins.app",
+            "webeins.net"
+        ]
+    },
+    {
         "name": "Stake",
         "url": "https://trading.hellostake.com/platform/update-profile/close-account",
         "difficulty": "easy",
