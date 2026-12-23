@@ -7447,6 +7447,23 @@
         ]
     },
     {
+        "name": "FlixBus",
+        "url": "https://support.flixbus.com/global/en/customer-account#personal-data-delete-account",
+        "url_de": "https://support.flixbus.com/de/de/mein-konto-verwalten#meine-persönlichen-daten-ändern-oder-mein-konto-löschen",
+        "difficulty": "medium",
+        "notes": "In the FlixBus app, go to 'My Account', then 'Settings', tap 'Delete Your Account' and confirm. Without the app, send an email from the address associated with your account or contact customer service via the chat on the linked page.",
+        "notes_de": "Gehe in der FlixBus App auf 'Mein Konto', dann auf 'Einstellungen', tippe auf 'Dein Konto löschen' und bestätige. Ohne die App kannst du eine E-Mail von der mit deinem Konto verknüpften Adresse senden oder den Kundenservice über den Chat auf der verlinkten Seite kontaktieren.",
+        "email": "data.protection@flixbus.com",
+        "email_subject": "FlixBus Account Deletion Request",
+        "email_body": "Please delete my FlixBus customer account and all personal data associated with it. My account is registered to this email address.",
+        "domains": [
+            "flixbus.com",
+            "flixbus.de",
+            "flixbus.fr",
+            "flixbus.co.uk"
+        ]
+    },
+    {
         "name": "Flixster",
         "url": "https://www.flixster.com",
         "difficulty": "hard",
