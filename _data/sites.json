@@ -9065,6 +9065,14 @@
         ]
     },
     {
+        "name": "Grana",
+        "url": "https://grana.com.vc/configuracoes",
+        "difficulty": "easy",
+        "notes": "Log in, scroll to the bottom of the linked page, click \"Excluir Minha Conta\" and follow the confirmation steps. You will be asked to type \"excluir conta\" and enter your password. Your email may stay reserved for some time and can't be reused.",
+        "notes_pt-BR": "Faça login, role até o fim da página do link, clique em \"Excluir Minha Conta\" e siga as etapas de confirmação. Será preciso digitar \"excluir conta\" e informar sua senha. Seu e-mail pode ficar reservado por um período e não poderá ser reutilizado.",
+        "domains": ["grana.com.vc"]
+    },
+    {
         "name": "Gravatar",
         "url": "https://gravatar.com",
         "difficulty": "impossible",
