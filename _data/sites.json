@@ -7447,6 +7447,23 @@
         ]
     },
     {
+        "name": "FlixBus",
+        "url": "https://support.flixbus.com/global/en/customer-account#personal-data-delete-account",
+        "url_de": "https://support.flixbus.com/de/de/mein-konto-verwalten#meine-pers%C3%B6nlichen-daten-%C3%A4ndern-oder-mein-konto-l%C3%B6schen",
+        "difficulty": "medium",
+        "notes": "In the FlixBus app, go to 'My Account', then 'Settings', tap 'Delete Your Account' and confirm. Without the app, send an email from the address associated with your account or contact customer service via the chat on the linked page.",
+        "notes_de": "Gehe in der FlixBus App auf 'Mein Konto', dann auf 'Einstellungen', tippe auf 'Dein Konto löschen' und bestätige. Ohne die App kannst du eine E-Mail von der mit deinem Konto verknüpften Adresse senden oder den Kundenservice über den Chat auf der verlinkten Seite kontaktieren.",
+        "email": "data.protection@flixbus.com",
+        "email_subject": "FlixBus Account Deletion Request",
+        "email_body": "Please delete my FlixBus customer account and all personal data associated with it. My account is registered to this email address.",
+        "domains": [
+            "flixbus.com",
+            "flixbus.de",
+            "flixbus.fr",
+            "flixbus.co.uk"
+        ]
+    },
+    {
         "name": "Flixster",
         "url": "https://www.flixster.com",
         "difficulty": "hard",
@@ -9973,6 +9990,14 @@
             "help.hotstar.com",
             "hotstar.com"
         ]
+    },
+    {
+        "name": "HousingAnywhere",
+        "url": "https://housinganywhere.com/my/profile/edit",
+        "difficulty": "easy",
+        "notes": "Sign in and click 'Delete account' on the linked page.",
+        "notes_de": "Melde dich an und klicke auf der verlinkten Seite auf 'Delete account'.",
+        "domains": ["housinganywhere.com"]
     },
     {
         "name": "Houzz",
@@ -13384,6 +13409,17 @@
         "domains": ["medibang.com"]
     },
     {
+        "name": "MEDION",
+        "url": "https://www.medion.com/de/shop/datenschutz",
+        "difficulty": "hard",
+        "notes": "Send an email from the address associated with your account and request the deletion of your account and personal data. You will lose access to your product registrations and support cases. Order data may be retained where required by law.",
+        "notes_de": "Sende eine E-Mail von der mit deinem Konto verknüpften Adresse und bitte um die Löschung deines Kontos und deiner personenbezogenen Daten. Du verlierst dadurch den Zugriff auf deine Produktregistrierungen und Serviceanfragen. Bestelldaten können aufgrund gesetzlicher Pflichten weiter aufbewahrt werden.",
+        "email": "datenschutz@medion.com",
+        "email_subject": "MEDION Account Deletion Request",
+        "email_body": "Please delete my MEDION account and all personal data associated with it. My account is registered to this email address.",
+        "domains": ["medion.com"]
+    },
+    {
         "name": "Medium",
         "url": "https://medium.com/me/settings",
         "difficulty": "easy",
@@ -14714,6 +14750,18 @@
         "difficulty": "hard",
         "notes": "You have to create a support case to delete your account",
         "domains": ["myparcel.nl"]
+    },
+    {
+        "name": "MyProtein",
+        "url": "https://www.myprotein.com/c/customer-services/privacy-and-security/",
+        "url_de": "https://de.myprotein.com/c/customer-services/privacy-and-security/",
+        "difficulty": "hard",
+        "notes": "Send an email from the address associated with your account and request the deletion of your account and personal data. Purchase records may be retained for invoicing, tax and warranty purposes.",
+        "notes_de": "Sende eine E-Mail von der mit deinem Konto verknüpften Adresse und bitte um die Löschung deines Kontos und deiner personenbezogenen Daten. Kaufbelege können für Rechnungs-, Steuer- und Garantiezwecke aufbewahrt werden.",
+        "email": "customer.experience@thehutgroup.com",
+        "email_subject": "MyProtein Account Deletion Request",
+        "email_body": "Please delete my MyProtein account and all personal data associated with it. My account is registered to this email address.",
+        "domains": ["myprotein.com"]
     },
     {
         "name": "MyScript",
@@ -20547,6 +20595,18 @@
         "notes": "Contact support via email and request your account to be deleted.",
         "notes_fr": "Contactez le support par mail pour faire supprimer votre compte",
         "domains": ["boutique.sb29.com"]
+    },
+    {
+        "name": "Staffeins",
+        "url": "https://team.staffeins.de/service/loeschung-persoenlicher-daten/",
+        "difficulty": "medium",
+        "notes": "Fill out the form on the linked page and confirm the request via the email you receive. Your data will only be fully deleted once all payroll processes are completed. If you are still employed there, the request is also treated as your resignation.",
+        "notes_de": "Fülle das Formular auf der verlinkten Seite aus und bestätige die Anfrage über die E-Mail, die du erhältst. Deine Daten werden erst vollständig gelöscht, wenn alle Abrechnungsvorgänge abgeschlossen sind. Falls du dort noch beschäftigt bist, gilt die Anfrage gleichzeitig als Kündigung.",
+        "domains": [
+            "staffeins.de",
+            "staffeins.app",
+            "webeins.net"
+        ]
     },
     {
         "name": "Stake",
