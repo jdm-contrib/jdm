@@ -18103,6 +18103,14 @@
         "domains": ["racknerd.com"]
     },
     {
+        "name": "Radar do Investidor",
+        "url": "https://radardoinvestidor.com.br/conta",
+        "difficulty": "easy",
+        "notes": "Log in, scroll to the bottom of the linked page, click \"Excluir Minha Conta\" and follow the confirmation steps. You will be asked to type \"excluir conta\" and enter your password.",
+        "notes_pt-BR": "Faça login, role até o fim da página do link, clique em \"Excluir Minha Conta\" e siga as etapas de confirmação. Será preciso digitar \"excluir conta\" e informar sua senha.",
+        "domains": ["radardoinvestidor.com.br"]
+    },
+    {
         "name": "radio.fr",
         "url": "https://www.radio.fr/#%2Fkonto_loeschen.jsf",
         "difficulty": "easy",
