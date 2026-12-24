@@ -9542,6 +9542,13 @@
         ]
     },
     {
+        "name": "Heimziel",
+        "url": "https://heimziel.de/konto-loeschen",
+        "difficulty": "easy",
+        "notes": "Log in at heimziel.de/konto and choose 'Konto löschen' at the bottom of the page. In the app, open 'Konto', tap 'Konto löschen' and confirm.",
+        "domains": ["heimziel.de"]
+    },
+    {
         "name": "HelloFax",
         "url": "https://www.hellofax.com/home/myAccount",
         "difficulty": "easy",
