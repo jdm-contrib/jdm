@@ -14284,6 +14284,13 @@
         ]
     },
     {
+        "name": "Moot",
+        "url": "https://moot.fyi/settings#account-deletion",
+        "difficulty": "easy",
+        "notes": "Under 'Your data', select 'Delete account' and confirm. Public posts and comments may remain under an anonymous author.",
+        "domains": ["moot.fyi"]
+    },
+    {
         "name": "Moovit",
         "url": "https://support.moovitapp.com/hc/requests/new",
         "difficulty": "hard",
