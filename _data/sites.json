@@ -17405,6 +17405,14 @@
         "domains": ["pokemmo.com"]
     },
     {
+        "name": "PokeSuite",
+        "url": "https://www.pokesuite.com/privacy",
+        "difficulty": "hard",
+        "notes": "Email from the Google account address used to sign in to request deletion of your synced Trainer profile and album data. Local browser progress can be cleared in browser settings.",
+        "email": "contact@pokesuite.com",
+        "domains": ["pokesuite.com"]
+    },
+    {
         "name": "Pokémon GO",
         "url": "https://niantic.helpshift.com/hc/faq/3518",
         "difficulty": "easy",
