@@ -1448,6 +1448,17 @@
         "domains": ["ara.cat"]
     },
     {
+        "name": "ArabyBot",
+        "url": "https://arabybot.com/delete-account?lang=en",
+        "url_ar": "https://arabybot.com/delete-account",
+        "difficulty": "easy",
+        "notes": "In the ArabyBot app open your account and choose 'Delete account' at the bottom, then type your password, or your email address if you signed up with Google or Facebook. Deletion is immediate. Without the app, send a request from your account's email address.",
+        "domains": [
+            "arabybot.com",
+            "app.arabybot.com"
+        ]
+    },
+    {
         "name": "Arc",
         "url": "https://resources.arc.net/hc/en-us/articles/22351623346327-Delete-My-Arc-Account",
         "difficulty": "medium",
