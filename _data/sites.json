@@ -17162,6 +17162,13 @@
         "domains": ["pixmind.io"]
     },
     {
+        "name": "PixNano",
+        "url": "https://pixnano.com/account",
+        "difficulty": "easy",
+        "notes": "Sign in with Google on your account page to delete your account. Deleting your account removes uploaded images, AI job history, and generated output files, while de-identified order and billing records may be retained where required by law. See the [Privacy Policy](https://pixnano.com/privacy) for details.",
+        "domains": ["pixnano.com"]
+    },
+    {
         "name": "Pixum",
         "url": "https://int.pixum.com/service/delete-account",
         "difficulty": "hard",
