@@ -23638,6 +23638,16 @@
         ]
     },
     {
+        "name": "VPNDetection",
+        "url": "https://app.vpndetection.io/settings/account/privacy",
+        "difficulty": "easy",
+        "notes": "Click \"Delete account\" at the bottom of the page and type your email address to confirm. If you have a paid plan, set it to cancel first.",
+        "domains": [
+            "vpndetection.io",
+            "app.vpndetection.io"
+        ]
+    },
+    {
         "name": "Vrbo",
         "url": "https://www.vrbo.com/user/delete",
         "difficulty": "easy",
