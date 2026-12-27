@@ -94,6 +94,13 @@
         "domains": ["1xbet.com"]
     },
     {
+        "name": "23andMe",
+        "url": "https://support.23andme.org/hc/en-us/articles/42964416955543-Requesting-23andMe-Account-Closure",
+        "difficulty": "medium",
+        "notes": "Request the closure in your Account Settings, then confirm it from the email 23andMe sends you. It can't be undone, so download your raw data first. Stored samples are discarded, and some limited information is kept.",
+        "domains": ["23andme.com"]
+    },
+    {
         "name": "280daily",
         "url": "https://280daily.com/settings/delete",
         "difficulty": "easy",
