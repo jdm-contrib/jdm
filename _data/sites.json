@@ -12508,6 +12508,13 @@
         "domains": ["livingcrafts.de"]
     },
     {
+        "name": "Living DNA",
+        "url": "https://support.livingdna.com/hc/en-us/articles/360016598000-How-do-I-delete-my-account",
+        "difficulty": "medium",
+        "notes": "Under Profiles, select the first 'Delete' button and 'Proceed with deletion', then confirm with your password and a one-time code. Don't delete single profiles first, as that can delay it. The stored DNA sample is destroyed too.",
+        "domains": ["livingdna.com"]
+    },
+    {
         "name": "Lnk.Bio",
         "url": "https://help.lnk.bio/en/articles/4300436-how-do-i-delete-my-account",
         "difficulty": "hard",
