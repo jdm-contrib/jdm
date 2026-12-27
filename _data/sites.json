@@ -641,6 +641,13 @@
         "domains": ["aimlabs.com"]
     },
     {
+        "name": "Aimosti",
+        "url": "https://www.aimosti.com/account#delete-account",
+        "difficulty": "easy",
+        "notes": "Sign in, type DELETE under 'Delete my account' and confirm. Genome data, reports and uploaded files are deleted. A de-identified record of orders and consents, without genetic data, is kept for about six years.",
+        "domains": ["aimosti.com"]
+    },
+    {
         "name": "aiqfome",
         "url": "https://aiqfome.com/",
         "difficulty": "hard",
