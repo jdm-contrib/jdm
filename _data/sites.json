@@ -14085,6 +14085,13 @@
         ]
     },
     {
+        "name": "MockupWrap",
+        "url": "https://mockupwrap.com/privacy#deletion",
+        "difficulty": "easy",
+        "notes": "Sign in, open Account settings, click \"Delete account\" at the bottom of the page, and type DELETE to confirm (requires a sign-in within the last 15 minutes). If you have an active Pro subscription, cancel renewal in Plan & billing and wait for paid access to end first, or email support@mockupwrap.com. Deleting your account permanently removes your account, favorites, and saved scene sets.",
+        "domains": ["mockupwrap.com"]
+    },
+    {
         "name": "Modrinth",
         "url": "https://modrinth.com/settings/account",
         "difficulty": "easy",
