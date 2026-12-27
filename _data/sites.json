@@ -7095,6 +7095,14 @@
         "domains": ["familysearch.org"]
     },
     {
+        "name": "FamilyTreeDNA",
+        "url": "https://help.familytreedna.com/hc/en-us/articles/4419316976783-Data-Deletion",
+        "difficulty": "hard",
+        "notes": "Email the request from your account's primary address. Give the tester's full name and the kit number if you know it, and confirm that you understand the deletion is permanent. The stored DNA sample is destroyed too.",
+        "email": "deletemydata@familytreedna.com",
+        "domains": ["familytreedna.com"]
+    },
+    {
         "name": "Fanatical",
         "url": "https://www.fanatical.com/en/account/login",
         "difficulty": "easy",
