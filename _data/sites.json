@@ -1448,6 +1448,20 @@
         "domains": ["ara.cat"]
     },
     {
+        "name": "ArabyHost",
+        "url": "https://arabyhost.com/en/help/close-account/",
+        "url_ar": "https://arabyhost.com/help/close-account/",
+        "email": "support@arabyhost.com",
+        "email_subject": "Delete my account",
+        "email_body": "Please delete my account and its data. The email address of my account is XXXXXX.",
+        "difficulty": "hard",
+        "notes": "Write from the email address of your account. Download your files and transfer the domains you want to keep first, because deleted files can't be restored.",
+        "domains": [
+            "arabyhost.com",
+            "panel.arabyhost.com"
+        ]
+    },
+    {
         "name": "Arc",
         "url": "https://resources.arc.net/hc/en-us/articles/22351623346327-Delete-My-Arc-Account",
         "difficulty": "medium",
