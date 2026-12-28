@@ -21275,6 +21275,16 @@
         "domains": ["surveytime.io"]
     },
     {
+        "name": "SV Number",
+        "url": "https://sms-verification-number.com/en/user/profile/",
+        "difficulty": "easy",
+        "notes": "Sign in, open your profile page, press the delete profile button and confirm. Deletion cannot be undone. Spend or request a refund of any balance first.",
+        "domains": [
+            "sms-verification-number.com",
+            "sv-number.com"
+        ]
+    },
+    {
         "name": "Svbtle",
         "url": "https://svbtle.com/settings/account",
         "difficulty": "easy",
