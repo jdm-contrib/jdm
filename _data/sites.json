@@ -94,6 +94,13 @@
         "domains": ["1xbet.com"]
     },
     {
+        "name": "23andMe",
+        "url": "https://support.23andme.org/hc/en-us/articles/42964416955543-Requesting-23andMe-Account-Closure",
+        "difficulty": "medium",
+        "notes": "Request the closure in your Account Settings, then confirm it from the email 23andMe sends you. It can't be undone, so download your raw data first. Stored samples are discarded, and some limited information is kept.",
+        "domains": ["23andme.com"]
+    },
+    {
         "name": "280daily",
         "url": "https://280daily.com/settings/delete",
         "difficulty": "easy",
@@ -632,6 +639,13 @@
         "difficulty": "easy",
         "notes": "Scroll to the bottom of the account info page and click the link.",
         "domains": ["aimlabs.com"]
+    },
+    {
+        "name": "Aimosti",
+        "url": "https://www.aimosti.com/account#delete-account",
+        "difficulty": "easy",
+        "notes": "Sign in, type DELETE under 'Delete my account' and confirm. Genome data, reports and uploaded files are deleted. A de-identified record of orders and consents, without genetic data, is kept for about six years.",
+        "domains": ["aimosti.com"]
     },
     {
         "name": "aiqfome",
@@ -7092,6 +7106,14 @@
         "domains": ["familysearch.org"]
     },
     {
+        "name": "FamilyTreeDNA",
+        "url": "https://help.familytreedna.com/hc/en-us/articles/4419316976783-Data-Deletion",
+        "difficulty": "hard",
+        "notes": "Email the request from your account's primary address. Give the tester's full name and the kit number if you know it, and confirm that you understand the deletion is permanent. The stored DNA sample is destroyed too.",
+        "email": "deletemydata@familytreedna.com",
+        "domains": ["familytreedna.com"]
+    },
+    {
         "name": "Fanatical",
         "url": "https://www.fanatical.com/en/account/login",
         "difficulty": "easy",
@@ -12530,6 +12552,13 @@
         "difficulty": "easy",
         "notes": "'My Account' ⮕ 'Terminate account'",
         "domains": ["livingcrafts.de"]
+    },
+    {
+        "name": "Living DNA",
+        "url": "https://support.livingdna.com/hc/en-us/articles/360016598000-How-do-I-delete-my-account",
+        "difficulty": "medium",
+        "notes": "Under Profiles, select the first 'Delete' button and 'Proceed with deletion', then confirm with your password and a one-time code. Don't delete single profiles first, as that can delay it. The stored DNA sample is destroyed too.",
+        "domains": ["livingdna.com"]
     },
     {
         "name": "Lnk.Bio",
