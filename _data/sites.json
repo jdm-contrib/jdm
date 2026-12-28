@@ -10756,6 +10756,16 @@
         ]
     },
     {
+        "name": "InternetData",
+        "url": "https://app.internetdata.io/settings/account/privacy",
+        "difficulty": "easy",
+        "notes": "Click \"Delete account\" at the bottom of the page and type your email address to confirm. If you have a paid plan, set it to cancel first.",
+        "domains": [
+            "internetdata.io",
+            "app.internetdata.io"
+        ]
+    },
+    {
         "name": "Internetometer",
         "url": "https://internetometer.com",
         "difficulty": "impossible",
