@@ -1448,6 +1448,17 @@
         "domains": ["ara.cat"]
     },
     {
+        "name": "ArabyBot",
+        "url": "https://arabybot.com/delete-account?lang=en",
+        "url_ar": "https://arabybot.com/delete-account",
+        "difficulty": "easy",
+        "notes": "In the ArabyBot app open your account and choose 'Delete account' at the bottom, then type your password, or your email address if you signed up with Google or Facebook. Deletion is immediate. Without the app, send a request from your account's email address.",
+        "domains": [
+            "arabybot.com",
+            "app.arabybot.com"
+        ]
+    },
+    {
         "name": "ArabyHost",
         "url": "https://arabyhost.com/en/help/close-account/",
         "url_ar": "https://arabyhost.com/help/close-account/",
