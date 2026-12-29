@@ -20000,6 +20000,13 @@
         "domains": ["skinbaron.de"]
     },
     {
+        "name": "Skip The Rest",
+        "url": "https://skiptherest.com/account/data",
+        "difficulty": "easy",
+        "notes": "In your account, open \"Your data\" and press \"Delete it\". You first see what goes and what stays. The page of a tool stays, because it is about the tool and not about you. See [what is deleted and what stays](https://skiptherest.com/privacy#leaving).",
+        "domains": ["skiptherest.com"]
+    },
+    {
         "name": "SKlauncher",
         "url": "https://skmedix.pl/settings",
         "difficulty": "easy",
