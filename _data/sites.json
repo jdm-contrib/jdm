@@ -11001,7 +11001,7 @@
         "name": "ITV",
         "url": "https://www.itv.com/watch/user/profile",
         "difficulty": "easy",
-        "notes": "Use the delete account option at the bottom of the page.",
+        "notes": "Go to Manage Account > Your Details > Edit Details and click Remove My Account at the bottom of the page.",
         "domains": ["itv.com"]
     },
     {
