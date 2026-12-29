@@ -11938,6 +11938,13 @@
         ]
     },
     {
+        "name": "LaunchYay",
+        "url": "https://launchyay.com/account/data",
+        "difficulty": "easy",
+        "notes": "In your dashboard, open \"Your data\" and press \"Delete it\". You first see what goes and what stays. A product page that has a launch date stays without your name, unless you take it down before you delete the account. See [what is deleted and what stays](https://launchyay.com/privacy#leaving).",
+        "domains": ["launchyay.com"]
+    },
+    {
         "name": "Layerwise",
         "url": "https://layerwise.app/docs/account/account-and-github#delete-your-account",
         "difficulty": "easy",
