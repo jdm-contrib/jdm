@@ -18864,6 +18864,13 @@
         ]
     },
     {
+        "name": "Rewardly",
+        "url": "https://rewardly.gg/account/privacy",
+        "difficulty": "easy",
+        "notes": "Log out and log in again, then open the linked page within 4 minutes and press \"Deactivate\". Your account is deleted 30 days later, unless you log in before then. The steps are explained in [this help article](https://support.rewardly.gg/en/articles/10537297-how-do-i-delete-or-deactivate-my-account).",
+        "domains": ["rewardly.gg"]
+    },
+    {
         "name": "Rexar Hosting",
         "url": "https://rexarhosting.nl/dashboard/profile/",
         "difficulty": "medium",
