@@ -21618,9 +21618,7 @@
         "email": "support@mytalkie.app",
         "email_subject": "Delete my account",
         "email_body": "Please delete my account.",
-        "domains": [
-            "mytalkie.app"
-        ]
+        "domains": ["mytalkie.app"]
     },
     {
         "name": "Tandoor",
