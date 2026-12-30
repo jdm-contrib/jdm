@@ -19644,6 +19644,13 @@
         "domains": ["sheepit-renderfarm.com"]
     },
     {
+        "name": "SheetRender",
+        "url": "https://sheetrender.com/settings",
+        "difficulty": "easy",
+        "notes": "Go to settings and click 'Delete account' under 'Danger zone'. Type DELETE and click 'Delete account' again to confirm. Deleting the account also cancels any active subscription.",
+        "domains": ["sheetrender.com"]
+    },
+    {
         "name": "Shein",
         "url": "https://shein.com/robot",
         "difficulty": "hard",
