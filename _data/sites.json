@@ -10231,6 +10231,13 @@
         "domains": ["hxcy.top"]
     },
     {
+        "name": "Hydrogen Audio",
+        "url": "https://hydrogenaudio.org/",
+        "difficulty": "impossible",
+        "notes": "Offers no account deletion or full notification opt-out. Email unsubscribe links redirect to login and push more alerts.",
+        "domains": ["hydrogenaudio.org"]
+    },
+    {
         "name": "Hype",
         "url": "https://support.hype.it/hc/it/articles/360003556214-Come-chiudere-il-conto",
         "difficulty": "medium",
