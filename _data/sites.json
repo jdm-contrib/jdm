@@ -7804,6 +7804,14 @@
         ]
     },
     {
+        "name": "Free Custom Domain Email",
+        "url": "https://freecustomdomain.email/terms/#contact",
+        "difficulty": "hard",
+        "notes": "Identify the account or domain and request account closure. Only an authorized representative can request organization-wide closure. Export any mail you need before closing the account.",
+        "email": "hello@mail.freecustomdomain.email",
+        "domains": ["freecustomdomain.email"]
+    },
+    {
         "name": "FreeBitco.In",
         "url": "https://freebitco.in",
         "difficulty": "impossible",
