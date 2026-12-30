@@ -21611,6 +21611,16 @@
         "domains": ["thetakeout.com"]
     },
     {
+        "name": "Talkie",
+        "url": "https://mytalkie.app/delete-account",
+        "difficulty": "hard",
+        "notes": "Most people have no account. If you bought a plan on the website, sign in and choose \"Cancel plan\" first, then send the email from the address you paid with.",
+        "email": "support@mytalkie.app",
+        "email_subject": "Delete my account",
+        "email_body": "Please delete my account.",
+        "domains": ["mytalkie.app"]
+    },
+    {
         "name": "Tandoor",
         "url": "https://tandoor.dev/privacy/",
         "difficulty": "hard",
