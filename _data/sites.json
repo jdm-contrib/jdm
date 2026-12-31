@@ -9516,6 +9516,13 @@
         "domains": ["totaljerkface.com"]
     },
     {
+        "name": "Hardcover",
+        "url": "https://hardcover.app/account/securityt",
+        "difficulty": "medium",
+        "notes": "Profile ⮕ settings ⮕ My account ⮕ Sign-in & security ⮕ Delete account ⮕ Click the mail they sent you",
+        "domains": ["hardcover.app"]
+    },
+    {
         "name": "Hardware webwinkel",
         "url": "https://hardwarewebwinkel.nl/",
         "difficulty": "hard",
