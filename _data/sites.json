@@ -19404,6 +19404,13 @@
         "domains": ["getscore.app"]
     },
     {
+        "name": "Scoutlio",
+        "url": "https://scoutlio.com/account",
+        "difficulty": "easy",
+        "notes": "On your account page, scroll to the bottom and click 'Delete my account' twice, then confirm.",
+        "domains": ["scoutlio.com"]
+    },
+    {
         "name": "Scratch",
         "url": "https://scratch.mit.edu/accounts/settings/delete_account_confirmation/",
         "difficulty": "easy",
