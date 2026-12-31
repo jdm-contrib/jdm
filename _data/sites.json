@@ -11041,6 +11041,16 @@
         "domains": ["ivpn.net"]
     },
     {
+        "name": "Izly",
+        "url": "https://www.izly.fr/notice_information_protection_donnees_personnelles.pdf",
+        "difficulty": "hard",
+        "notes": "Contact the mail corresponding to your crous, you can find the list [here (page 8-9)](https://www.izly.fr/notice_information_protection_donnees_personnelles.pdf) (example for the crous of Britany : dpo@crous-rennes.fr). You must clearly prove your identity by stating your full name, the address to which you want the response sent, sign your request, and attach a photocopy of an identity document bearing your signature.",
+        "notes_fr": "Contacter le mail correscondant à votre crous, vous retrouverez les différents mails [ici (page 8-9)](https://www.izly.fr/notice_information_protection_donnees_personnelles.pdf) (exemple pour le crous de Bretagne : dpo@crous-rennes.fr). Vous devez impérativement justifier de votre identité en indiquant clairement vos nom et prénoms, l’adresse à laquelle vous souhaitez que la réponse vous soit envoyée, signer votre demande et y joindre la photocopie d’un document d’identité comportant votre signature.",
+        "email_subject": "Demande de suppression de compte",
+        "email_body": "Bonjour, je souhaiterai supprimer mon compte Izly au nom de <PRENOM><NOM>. Je souhaiterai que la réponse me soit envoyée à l'adresse suivante : <ADRESSE>. <SIGNATURE><PHOTOCOPIE D'UN DOCUMENT COMPORTANT VOTRE SIGNATURE>",
+        "domains": ["izly.fr"]
+    },
+    {
         "name": "Izy Smart",
         "url": "https://play.google.com/store/apps/details?id=br.com.intelbras.smart",
         "difficulty": "easy",
