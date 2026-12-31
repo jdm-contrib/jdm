@@ -2996,6 +2996,13 @@
         "domains": ["booth.pm"]
     },
     {
+        "name": "BoothSets",
+        "url": "https://boothsets.com/account/settings",
+        "difficulty": "easy",
+        "notes": "Sign in, select \"Delete account\" in Settings, type DELETE, then select \"Permanently delete account\". You must have signed in within the last 15 minutes. If your subscription is active, turn off renewal and wait for the paid period to end. If a subscription payment is overdue, email support@boothsets.com. Deleting your account removes your ability to re-download purchased or unlocked templates. See the [privacy policy](https://boothsets.com/privacy#deletion) for details.",
+        "domains": ["boothsets.com"]
+    },
+    {
         "name": "Boots Viewpoint",
         "url": "https://www.bootsviewpoint.co.uk",
         "difficulty": "hard",
