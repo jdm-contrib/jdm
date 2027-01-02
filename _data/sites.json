@@ -11300,6 +11300,13 @@
         "domains": ["juejin.cn"]
     },
     {
+        "name": "JuicySMS",
+        "url": "https://juicysms.com/myaccount",
+        "difficulty": "easy",
+        "notes": "Scroll down to 'Delete Account', enter your password and confirm. If you signed up with Google or Apple, type DELETE instead of a password. This cannot be undone.",
+        "domains": ["juicysms.com"]
+    },
+    {
         "name": "Jusbrasil",
         "url": "https://www.jusbrasil.com.br/configuracoes",
         "difficulty": "easy",
