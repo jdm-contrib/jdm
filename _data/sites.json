@@ -23823,6 +23823,14 @@
         "domains": ["volet.com"]
     },
     {
+        "name": "Vortaris",
+        "url": "https://vortaris.co/delete-account",
+        "url_pt-BR": "https://vortaris.co/excluir-conta",
+        "difficulty": "easy",
+        "notes": "Open the account menu, choose Delete account, type DELETE and confirm.",
+        "domains": ["vortaris.co"]
+    },
+    {
         "name": "VoucherCodes",
         "url": "https://support.vouchercodes.co.uk/hc/en-us/articles/360000349566-How-do-I-delete-my-Account-",
         "difficulty": "hard",
